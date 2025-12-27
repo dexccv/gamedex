@@ -1,0 +1,36 @@
+{
+  "name": "slot-game",
+  "version": "1.0.0",
+  "description": "Javascript NxN slot game",
+  "scripts": {
+    "format:code": "npx prettier --write .",
+    "format:check": "npx prettier --check .",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "npx http-server dist -o -c-1 -p 8080 --utc",
+    "start": "npx http-server dist -c-1 -p $SERVER_PORT"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n1md7/slot-game.git"
+  },
+  "keywords": [
+    "slot",
+    "game"
+  ],
+  "author": "Harry Kodua",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/n1md7/slot-game/issues"
+  },
+  "homepage": "https://github.com/n1md7/slot-game#readme",
+  "dependencies": {
+    "http-server": "^14.1.1",
+    "howler": "^2.2.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "vite": "^5.0.12"
+  }
+}
